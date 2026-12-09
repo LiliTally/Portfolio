@@ -355,9 +355,9 @@ function App() {
                 <div className="project-art" aria-hidden="true">
                   {project.number === '01' ? (
                     <img
-                      src="/smart-sante.png"
-                      alt="Smart Santé 2035"
-                    />
+  src="/smart-sante.png"
+  alt="Aperçu du projet Smart Santé 2035"
+/>
                   ) : (
                     <>
                       <div className="diagram">
