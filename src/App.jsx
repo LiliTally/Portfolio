@@ -549,11 +549,7 @@ function App() {
 
               <div>
                 
-                <a
-  href="/CV-Rova-Tally.pdf"
-  download="CV_Rova_Tally.pdf"
-  className="btn btn-primary"
->
+                <a href="/CV_Rova_Tally.pdf" download>
   Télécharger mon CV
 </a>
               </div>
